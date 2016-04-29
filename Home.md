@@ -3,8 +3,8 @@
 
 ONLY IN LINUX OS
 
-#git clone https://github.com/m4n3dw0lf/PytheM/
+$sudo git clone https://github.com/m4n3dw0lf/PytheM/
 
-#pip install -r requirements.txt
+$sudo pip install -r requirements.txt
 
-#./pythem
+$sudo ./pythem
