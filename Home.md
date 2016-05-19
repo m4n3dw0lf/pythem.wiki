@@ -1,6 +1,6 @@
-#Instalação
+#Installation
 
-- Compatível somente com sistemas operacionais GNU/Linux
+- Only for GNU/Linux OS systems
 
 $sudo git clone https://github.com/m4n3dw0lf/PytheM/<br />
 $sudo pip install -r requirements.txt <br />
