@@ -1,7 +1,7 @@
 #Instalação
 
-Só funciona em sistemas operacionais GNU/Linux
+- Compatível somente com sistemas operacionais GNU/Linux
 
-$sudo git clone https://github.com/m4n3dw0lf/PytheM/
-$sudo pip install -r requirements.txt
-$sudo ./pythem
+$sudo git clone https://github.com/m4n3dw0lf/PytheM/<br />
+$sudo pip install -r requirements.txt <br />
+$sudo ./pythem <br />
