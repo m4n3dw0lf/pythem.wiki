@@ -1,6 +1,6 @@
 #Installation
 
-- Only for GNU/Linux OS systems
+- Only for GNU/Linux OS
 
 $sudo git clone https://github.com/m4n3dw0lf/PytheM/<br />
 $cd PytheM <br/>
