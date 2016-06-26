@@ -13,6 +13,15 @@ select the jarvis.ino file then upload to the Arduino Leonardo. <br />
 
 $cd PytheM<br/>
 $sudo pip install -r requirements.txt <br />
+
+(if PyAudio gcc error)<br />
+$sudo apt-get update<br />
+$sudo apt-get install libasound-dev libjack-jackd2-dev portaudio19-dev python-pyaudio<br />
+$sudo pip install -r requiremenst.txt <br />
+(Close PyAudio) <br />
+
+Now you are ready to rock:<br /> 
+(Stay in the main directory to use all resources)<br />
 $sudo ./pythem <br/>
 
 #ARP spoofing - Man-in-the-middle HTTP
