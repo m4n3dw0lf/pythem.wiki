@@ -26,8 +26,8 @@ pythem> set interface<br/>
 pythem> set gateway<br/>
 [+] Enter the gateway: 192.168.1.1<br/>
 pythem> arpspoof start<br/>
-['*'] Setting the packet forwarding.<br/>
-['*'] Iptables redefined<br/>
+[+] Setting the packet forwarding.<br/>
+[+] Iptables redefined<br/>
 [+] ARP spoofing initialized.<br/>
 pythem> sniff<br/>
 [+] Enter the filter: port 80<br/>
@@ -45,8 +45,8 @@ pythem> set interface<br/>
 pythem> set gateway<br/>
 [+] Enter the gateway: 192.168.0.1<br/>
 pythem> arpspoof start<br/>
-['*'] Setting the packet forwarding.<br/>
-['*'] Iptables redefined<br/>
+[+] Setting the packet forwarding.<br/>
+[+] Iptables redefined<br/>
 [+] ARP spoofing initialized.<br/>
 pythem> dnsspoof start<br/>
 [+] Domain to be spoofed: www.google.com<br/>
