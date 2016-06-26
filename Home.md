@@ -14,6 +14,13 @@ select the jarvis.ino file then upload to the Arduino Leonardo. <br />
 $cd PytheM<br/>
 $sudo pip install -r requirements.txt <br />
 
+(if NetfilterQueue error)<br />
+$sudo apt-get update<br />
+$sudo apt-get install build-essential python-dev libnetfilter-queue-dev<br />
+$sudo pip install -r requirements.txt <br />
+<Close NetfilterQueue error) <br />
+
+
 (if PyAudio gcc error)<br />
 $sudo apt-get update<br />
 $sudo apt-get install libasound-dev libjack-jackd2-dev portaudio19-dev python-pyaudio<br />
