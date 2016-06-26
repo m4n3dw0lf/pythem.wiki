@@ -39,7 +39,7 @@ pythem> sniff<br/>
 - commands:
 
 pythem> set target<br/>
-[+] Enter the target(s): 192.168.0.8<br/>
+[+] Enter the target(s): 192.168.0.0/24<br/>
 pythem> set interface<br/>
 [+] Enter the interface: wlan0<br/>
 pythem> set gateway<br/>
