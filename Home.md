@@ -18,7 +18,7 @@ $sudo pip install -r requirements.txt <br />
 $sudo apt-get update<br />
 $sudo apt-get install build-essential python-dev libnetfilter-queue-dev<br />
 $sudo pip install -r requirements.txt <br />
-<Close NetfilterQueue error) <br />
+(Close NetfilterQueue error) <br />
 
 
 (if PyAudio gcc error)<br />
