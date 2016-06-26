@@ -18,7 +18,7 @@ $sudo pip install -r requirements.txt <br />
 $sudo apt-get update<br />
 $sudo apt-get install libasound-dev libjack-jackd2-dev portaudio19-dev python-pyaudio<br />
 $sudo pip install -r requiremenst.txt <br />
-(Close PyAudio) <br />
+(Close PyAudio error) <br />
 
 Now you are ready to rock:<br /> 
 (Stay in the main directory to use all resources)<br />
