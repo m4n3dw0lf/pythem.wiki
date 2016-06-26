@@ -1,7 +1,6 @@
 #Installation
 
 $sudo git clone https://github.com/m4n3dw0lf/PytheM/ <br />
-
 (OPTIONAL)<br />
 plug your Arduino Leonardo <br />
 open the arduino IDE > Tools > Board then select Arduino Leonardo <br />
