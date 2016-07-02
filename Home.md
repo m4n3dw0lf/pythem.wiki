@@ -50,7 +50,7 @@ $sudo ./pythem
 
 ##ARP+DNS spoof - fake page redirect to credential harvester
 
-###(use SET or some site cloner to clone the site of your choice and host in the apache2)<br/> 
+- use SET or any other site cloner to clone the site of your choice and host in the apache2 
 
 - commands:
 ```
@@ -83,8 +83,8 @@ $sudo ./pythem
 
 ## Web page formulary brute-force
 
-###(First get the source of the web page formulary and get the id= parameter of the login and password)
-###(Show the redirect results of the attempt so if goes to a different page may have worked.)
+- First get the source of the web page formulary and get the id= value of the login and password.
+- Show the redirect results of the attempt so if goes to a different page may have worked.
 
 - commands:
 ```
