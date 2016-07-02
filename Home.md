@@ -102,10 +102,10 @@ $sudo ./pythem
 ##URL content buster
 
 - commands:
-
+```
   pythem> set target
   [+] Enter the target(s): http://testphp.vulnweb.com/index.php?id=
   pythem> set file 1to100.txt
   pythem> brute-force url
   [+] Content URL bruter initialized.
-
+```
