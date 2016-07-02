@@ -44,7 +44,7 @@ $sudo ./pythem
   [+] Setting the packet forwarding.
   [+] Iptables redefined.
   [+] ARP spoofing initialized.
-  pythem> sniff<br/>
+  pythem> sniff
   [+] Enter the filter: http
 ```
 
