@@ -15,10 +15,18 @@ Now you are ready to rock:<br />
 
 # Examples
 
+- [ARP spoofing - Man-in-the-middle HTTP](https://github.com/m4n3dw0lf/PytheM/wiki#arp-spoofing---man-in-the-middle-http).
+- [ARP+DNS spoof - fake page redirect to credential harvester](https://github.com/m4n3dw0lf/PytheM/wiki#arpdns-spoof---fake-page-redirect-to-credential-harvester).
+- [SSH Brute-Force attack](https://github.com/m4n3dw0lf/PytheM/wiki#ssh-brute-force-attack).
+- [Web page formulary brute-force](https://github.com/m4n3dw0lf/PytheM/wiki#web-page-formulary-brute-force).
+- [URL content buster](https://github.com/m4n3dw0lf/PytheM/wiki#url-content-buster).
+
+# Exploit Development with PytheM
+
+- [Exploit Development 1: Overwriting Instruction Pointer](https://github.com/m4n3dw0lf/PytheM/wiki#exploit-development-1-overwriting-instruction-pointer)
 
 ##ARP spoofing - Man-in-the-middle HTTP
 
-- commands:
 ```  
   pythem> set interface
   [+] Enter the interface: wlan0
@@ -36,7 +44,6 @@ Now you are ready to rock:<br />
 
 - use SET or any other site cloner to clone the site of your choice and host in the apache2 
 
-- commands:
 ```
   pythem> set target
   [+] Enter the target(s): 192.168.0.8
@@ -55,7 +62,6 @@ Now you are ready to rock:<br />
 
 #SSH Brute-Force attack
 
-- commands:
 ```
   pythem> service ssh start
   pythem> set target 
