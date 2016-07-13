@@ -19,12 +19,12 @@
   - arpmode
 
   examples:
- ```
+```
    pythem> set interface
    [+] Enter the interface:
              or
    pythem> set interface wlan0
- ```
+```
 
 - **print**:	       Print a variable's value.
 
