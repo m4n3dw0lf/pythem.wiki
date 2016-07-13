@@ -29,9 +29,9 @@
 - **print**:	       Print a variable's value.
 
   examples:
- ```
+```
    pythem> print gateway
- ```
+```
 
 ## SECTION - NETWORK AND MAN-IN-THE-MIDDLE
 
@@ -60,20 +60,20 @@
   - stop
 
   examples:
- ```
+```
    arpspoof start
    arpspoof stop
- ```
+```
 
 - **dnsspoof**:		Start a dnsspoofing attack.
 
  > Should be called after an arpspoofing attack has been started
 
   examples:
- ```
+```
    pythem> dnsspoof start
    pythem> dnsspoof stop
- ```
+```
 
 - **sniff**:		Start sniffing packets.
 
@@ -84,22 +84,22 @@
   - dns
   
   examples:
- ```
+```
    pythem> sniff http
 	  or
    pythem> sniff
    [+] Enter the filter: port 1337 and host 10.0.1.5  (tcpdump-like format)
- ```
+```
 
 - **pforensic**:	Start a packet-analyzer
 
  > Should be called after setting interface and  a file with a .pcap file
 
   examples:
- ```
+```
    pythem> pforensic
    pforensic> help
- ```
+```
 
 ## SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING
 
@@ -114,11 +114,11 @@
   - tcp
  
   examples:
- ```
+```
    pythem> set file ./exec
    pythem> xploit stdin
    xploit> help
- ```
+```
 
 - **fuzz**:	        Start a local file stdin fuzzer or a tcp fuzzer
 
@@ -131,10 +131,10 @@
   - tcp		
 
   examples:
- ```
+```
    pythem> fuzz stdin
    pythem> fuzz tcp
- ```
+```
 
 ## SECTION - BRUTE-FORCE
 
@@ -150,10 +150,10 @@
   - webform	| url (with http:// or https://) as target
 
   examples:
- ```
+```
    pythem> brute-force webform
    pythem> brute-force ssh
- ```
+```
 
 ## SECTION - UTILS
 
@@ -163,42 +163,42 @@
  > Should be called after setting target (ip address)
 
   examples:
- ```
+```
    pythem> geoip
 	  or
    pythem> geoip 8.8.8.8 (without setting target)
- ```
+```
 
 
 - **decode/encode**:	Decode or encode a string with a chosen pattern
 
   examples:
- ```
+```
    pythem> decode base64
    [*] String to be decoded:
             or
    pythem> encode hex
    [*] String to be encoded:
- ```
+```
 
 - **cookiedecode**:	Decode a base64 url encoded cookie value.
 
   example:
- ```
+```
    pythem> cookiedecode
- ```
+```
 
 > Anything else will be executed in the terminal like ls, nano, cat, etc.
 
 ## Jarvis - voice-controlled assistant
 link: https://github.com/m4n3dw0lf/Jarvis
-```
+
 - **jarvis**
 
  > type jarvis-help to see the jarvis help page.
 
   examples:
-  ```
+```
    pythem> jarvis	  (Call Jarvis in speech recognition mode)
 
    pythem> jarvis-help    (Print the Jarvis help message)
@@ -219,5 +219,4 @@ link: https://github.com/m4n3dw0lf/Jarvis
    pythem> jarvis-read 	  (Should be called after setting file.)
    	  or
    pythem> jarvis-read file.txt
-
-  ```
+```
