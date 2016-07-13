@@ -1,6 +1,6 @@
 # PytheM
 
-PytheM is a python pentesting framework. It has been developed in the hope that it will be useful and I don't take responsibility for any misapplication of it. Only runs on GNU/Linux OS, check [wiki](https://github.com/m4n3dw0lf/PytheM/wiki) to see examples. 
+PytheM is a python pentesting framework. It has been developed in the hope that it will be useful and I don't take responsibility for any misapplication of it. Only runs on GNU/Linux OS.
 
 #Installation
 
