@@ -13,7 +13,7 @@
 Now you are ready to rock:<br /> 
 - $sudo ./pythem
 
-# [Examples](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#examples)
+# Examples
 
 - [ARP spoofing - Man-in-the-middle HTTP](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#arp-spoofing---man-in-the-middle-http).
 - [ARP+DNS spoof - fake page redirect to credential harvester](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#arpdns-spoof---fake-page-redirect-to-credential-harvester).
