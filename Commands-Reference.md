@@ -51,7 +51,7 @@
 
 - **arpspoof**:		Start or stop an arpspoofing attack.
 
- > Optional setting arpmode to select arpspoofing mode should be filled with rep or req 
+ > Optional setting arpmode to select arpspoofing mode, should be filled with rep or req 
  > rep to spoof responses, req to spoof requests
 
  arguments:
