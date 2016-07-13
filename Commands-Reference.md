@@ -116,7 +116,13 @@
   examples:
 ```
    pythem> set file ./exec
+
    pythem> xploit stdin
+           or
+   pythem> xploit
+   [*] Select one xploit mode, options = stdin/tcp
+   [+] Exploit mode:
+
    xploit> help
 ```
 
