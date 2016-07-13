@@ -25,4 +25,3 @@ Now you are ready to rock:<br />
 
 - [Exploit Development 1: Overwriting Instruction Pointer](https://github.com/m4n3dw0lf/PytheM/wiki/Exploit-development#exploit-development-1-overwriting-instruction-pointer)
 
-```
