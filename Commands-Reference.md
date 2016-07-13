@@ -52,6 +52,7 @@
 - **arpspoof**:		Start or stop an arpspoofing attack.
 
  > Optional setting arpmode to select arpspoofing mode, should be filled with rep or req 
+ 
  > rep to spoof responses, req to spoof requests
 
  arguments:
@@ -107,6 +108,7 @@
 - **xploit**:		Interactive stdin or tcp exploit development shell
 
  > The stdin argument should be called after setting file
+ 
  > The tcp argument should be called after setting target
 
  arguments:
@@ -129,6 +131,7 @@
 - **fuzz**:	        Start a local file stdin fuzzer or a tcp fuzzer
 
  > The stdin should be called after setting file
+ 
  > The tcp should be called after setting target
 
  arguments:
