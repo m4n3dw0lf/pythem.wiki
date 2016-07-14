@@ -128,23 +128,6 @@
    xploit> help
 ```
 
-- **fuzz**:	        Start a local file stdin fuzzer or a tcp fuzzer
-
- > The stdin should be called after setting file
- 
- > The tcp should be called after setting target
-
- arguments:
-
-  - stdin	
-  - tcp		
-
-  examples:
-```
-   pythem> fuzz stdin
-   pythem> fuzz tcp
-```
-
 ## SECTION - BRUTE-FORCE
 
 
