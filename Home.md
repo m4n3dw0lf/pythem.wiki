@@ -24,6 +24,7 @@ PytheM is a python penetration testing framework. It has been developed in the h
  - [JARVIS COMMANDS REFERENCE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#jarvis-commands-reference)
 - [SECTION - CORE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---core)
 - [SECTION - NETWORK AND MAN-IN-THE-MIDDLE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---network-and-man-in-the-middle)
+ - [PFORENSIC COMMANDS REFERENCE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#pforensic-commands-reference)
 - [SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---exploit-development-and-reverse-engineering)
  - [XPLOIT COMMANDS REFERENCE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#xploit-commands-reference)
 - [SECTION - BRUTE-FORCE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---brute-force)
