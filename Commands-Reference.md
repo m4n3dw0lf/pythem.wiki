@@ -311,16 +311,16 @@ link: https://github.com/m4n3dw0lf/Jarvis
 
 ALL THE COMMANDS ARE VOICE-COMMANDS THAT YOU NEED TO SPEAK TO JARVIS.<br />
 
--**exit**/**quit** :	 	Terminate the program.
+- **exit**/**quit** :	 	Terminate the program.
 
 
--**sleep**/**stop**/**wait**:   Sleep until you say "Jarvis"
+- **sleep**/**stop**/**wait**:   Sleep until you say "Jarvis"
 
 
--**newspaper**/**news**: 	Read the top trending news from reddit.
+- **newspaper**/**news**: 	Read the top trending news from reddit.
 
 
--**say**/**speak** [message]:    Ask Jarvis to say something.
+- **say**/**speak** [message]:    Ask Jarvis to say something.
 
  examples(say):
 ```
@@ -328,43 +328,43 @@ ALL THE COMMANDS ARE VOICE-COMMANDS THAT YOU NEED TO SPEAK TO JARVIS.<br />
   speak my name is Jarvis
 ```
 
--**run** [script]:	 	Run .sh script that you place on the scripts folder with chmod +x
+- **run** [script]:	 	Run .sh script that you place on the scripts folder with chmod +x
 
  example(say):
 ```
   run firewall		 	| Place a firewall.sh on the scripts folder and give execution privilege first
 ```
 
--**browser**:		 	Ask Jarvis to start your default browser.
+- **browser**:		 	Ask Jarvis to start your default browser.
 
  example(say):
 ```
   browser
 ```
 
--**terminal**:		 	Ask Jarvis to open a gnome-terminal.
+- **terminal**:		 	Ask Jarvis to open a gnome-terminal.
 
  example(say):
 ```
   terminal
 ```
 
--**search** [query]	 	Ask Jarvis to search query via google.
+- **search** [query]	 	Ask Jarvis to search query via google.
 
  example(say):
 ```
   search python programming.
 ```
  
--**input** [keystroke]:   	Send a command to the Arduino Leonardo without entering editor mode
+- **input** [keystroke]:   	Send a command to the Arduino Leonardo without entering editor mode
 
-        ARDUINO LEONARDO REQUIRED.<br/>
+        ARDUINO LEONARDO REQUIRED.
 
  voice commands: (Same as EDITOR MODE )
 
- -**editor**: 			Start the editor mode.
+- **editor**: 			Start the editor mode.
 
-        ARDUINO LEONARDO REQUIRED.<br/> 
+        ARDUINO LEONARDO REQUIRED. 
 ```
 	    [EDITOR MODE]
 ```
