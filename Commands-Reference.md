@@ -101,6 +101,23 @@
    pythem> pforensic
    pforensic> help
 ```
+### PFORENSIC COMMANDS REFERENCE
+
+- **help**:   			Print the help message
+
+- **clear**:			Clean the screen, same as GNU/Linux OS "clear"
+
+- **exit/quit**:		Return to pythem
+
+
+- **show**:			Display all the packets and their index numbers.
+
+- **conversations**:		Display pictogram with conversations between hosts from the analyzed file.
+
+- **packetdisplay** [num]:	Display the full content of index selected packet.
+
+- **packetload** [num]:		Display the payload of index selected packet.
+
 
 ## SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING
 
