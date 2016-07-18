@@ -251,11 +251,11 @@ example:
 
   - ssh		| ip address as target
   - url		| url (with http:// or https://) as target
-  - webform	| url (with http:// or https://) as target
+  - form	| url (with http:// or https://) as target
 
   examples:
 ```
-   pythem> brute-force webform
+   pythem> brute-force form
    pythem> brute-force ssh
 ```
 
