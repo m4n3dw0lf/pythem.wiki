@@ -243,7 +243,7 @@ example:
 ## SECTION - BRUTE-FORCE
 
 
-- **brute-force**:	Start a brute-force attack.
+- **brute**:	Start a brute-force attack.
 
  > Should be called after setting a target and a word-list file path
 
@@ -255,8 +255,8 @@ example:
 
   examples:
 ```
-   pythem> brute-force form
-   pythem> brute-force ssh
+   pythem> brute form
+   pythem> brute ssh
 ```
 
 ## SECTION - UTILS
