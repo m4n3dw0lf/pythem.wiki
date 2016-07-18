@@ -299,30 +299,30 @@ link: https://github.com/m4n3dw0lf/Jarvis
 
 - **jarvis**
 
- > type jarvis-help to see the jarvis help page.
+ > type 'jarvis help' to see the jarvis help page.
 
   examples:
 ```
    pythem> jarvis	  (Call Jarvis in speech recognition mode)
 
-   pythem> jarvis-help    (Print the Jarvis help message)
+   pythem> jarvis help    (Print the Jarvis help message)
 
-   pythem> jarvis-log     (Check the Jarvis log)
+   pythem> jarvis log     (Check the Jarvis log)
    [+] Jarvis log system.
    [.] Error log  - type: err 
    [.] Output log - type: out
    [+] Select:
            or
-   pythem> jarvis-log err
+   pythem> jarvis log err
 
-   pythem> jarvis-say     (Ask Jarvis to say something)
+   pythem> jarvis say     (Ask Jarvis to say something)
    [+] Jarvis speaker:
 	  or
-   pythem> jarvis-say hello my name is jarvis.
+   pythem> jarvis say hello my name is jarvis.
 
-   pythem> jarvis-read 	  (Should be called after setting file.)
+   pythem> jarvis read 	  (Should be called after setting file.)
    	  or
-   pythem> jarvis-read file.txt
+   pythem> jarvis read file.txt
 ```
 ###JARVIS COMMANDS REFERENCE
 
