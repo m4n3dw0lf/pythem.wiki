@@ -35,7 +35,7 @@
   pythem> sniff dns
 ```
 
-##Inject BeEF hook
+##Man-in-the-middle inject BeEF hook
   
   - Start BeEF xss framework and get the hook script url
 
@@ -65,7 +65,7 @@
   [+] Enter the username to bruteforce: anon123
 ```
 
-## Web page formulary brute-force
+##Web page formulary brute-force
 
 - First get the source of the web page formulary and get the id= value of the login and password.
 - Show the redirect results of the attempt so if goes to a different page may have worked.
