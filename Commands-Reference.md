@@ -70,10 +70,30 @@
 
  > Should be called after an arpspoofing attack has been started
 
+ arguments:
+
+  - start
+  - stop  
+
   examples:
 ```
    pythem> dnsspoof start
    pythem> dnsspoof stop
+```
+
+- **inject**:           Start a web server with a script to inject
+
+ > Should be used after a arpspoof has been started
+
+ arguments:
+
+  - start
+  - stop
+
+  examples:
+```
+   pythem> inject start
+   pythem> inject stop
 ```
 
 - **sniff**:		Start sniffing packets.
