@@ -225,7 +225,7 @@
    [+] Search (instructions/opcode):
                  or
    xploit> search instructions			? - any character
-   [+] Find: pop ?di				     % - any character
+   [+] Find: pop ?di				    % - any character
 
    xploit> search opcode
    [+] Find: ffe4
