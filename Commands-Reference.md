@@ -118,7 +118,9 @@
  arguments:
 
   - mitmdrop     > Start to filter and drop man-in-the-middle traffic.
-    > an arpspoof need to be initialized to block the network of the target IP address or Range.
+
+   > ARP spoofing need to be initialized to block the network of the target IP address or Range.
+
   examples:
 ```
    pythem> dos mitmdrop
