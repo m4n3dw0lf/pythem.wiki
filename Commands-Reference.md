@@ -33,7 +33,7 @@
    pythem> print gateway
 ```
 
-## SECTION - NETWORK AND MAN-IN-THE-MIDDLE
+## SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)
 
 
 - **scan**:		Make a tcp/manualport/arp scan.
