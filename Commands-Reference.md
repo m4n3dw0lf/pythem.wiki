@@ -101,6 +101,7 @@
  > Should be called after setting an interface
 
  sniff custom filters:
+
   - http
   - dns
   
@@ -110,6 +111,17 @@
 	  or
    pythem> sniff
    [+] Enter the filter: port 1337 and host 10.0.1.5  (tcpdump-like format)
+```
+
+- **dos**:              Start a Denial of Service attack (DOS).
+
+ arguments:
+
+  - mitmdrop     > Start to filter and drop man-in-the-middle traffic.
+    > an arpspoof need to be initialized to block the network of the target IP address or Range.
+  examples:
+```
+   pythem> dos mitmdrop
 ```
 
 - **pforensic**:	Start a packet-analyzer
@@ -269,9 +281,9 @@ example:
 
  arguments:
 
-  - ssh		| ip address as target
-  - url		| url (with http:// or https://) as target
-  - form	| url (with http:// or https://) as target
+  - ssh		> ip address as target
+  - url		> url (with http:// or https://) as target
+  - form	> url (with http:// or https://) as target
 
   examples:
 ```
