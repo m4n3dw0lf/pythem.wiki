@@ -92,7 +92,7 @@
   [+] Content URL bruter initialized.
 ```
 
-##overthrow the DNS of LAN range/IP address
+##Overthrow the DNS of LAN range/IP address
 
 > It can be quite useful overthrow the DNS to force the administrator to connect with his credentials to the HTTP server of the router to check what's happening while the sniffer 80 is running kk.
 
