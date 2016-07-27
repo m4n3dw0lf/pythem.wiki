@@ -117,13 +117,15 @@
 
  arguments:
 
-  - mitmdrop     > Start to filter and drop man-in-the-middle traffic.
+  - mitmdrop     > Start to drop DNS queries that pass through man-in-the-middle traffic.
 
    > ARP spoofing need to be initialized to block the network of the target IP address or Range.
 
   examples:
 ```
    pythem> dos mitmdrop
+
+   pythem> dos stop      (Stop any kind of Denial of Service attack already initialized.)
 ```
 
 - **pforensic**:	Start a packet-analyzer
