@@ -92,7 +92,7 @@
   [+] Content URL bruter initialized.
 ```
 
-##DoS LAN without deauthentication.
+##Jam DNS of LAN range/IP address
 
 ```
 pythem> set interface wlan0
