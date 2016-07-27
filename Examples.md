@@ -104,6 +104,6 @@ pythem> arpspoof start
 [*] Setting the packet forwarding.
 [+] ARP spoofing initialized.
 pythem> dos mitmdrop
-[+] Man-in-the-middle packet dropping initialized.
+[+] Man-in-the-middle DNS jammer initialized.
 pythem> sniff http
 ```
