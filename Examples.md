@@ -94,7 +94,7 @@
 
 ##Jam DNS of LAN range/IP address
 
-> It can be quite useful overthrow the DNS to force the administrator to connect with his credentials to the HTTP server of the router while the sniffer is running
+> It can be quite useful overthrow the DNS to force the administrator to connect with his credentials to the HTTP server of the router to check what's happening while the sniffer 80 is running kk.
 
 ```
 pythem> set interface wlan0
