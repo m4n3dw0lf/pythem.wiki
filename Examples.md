@@ -92,7 +92,7 @@
   [+] Content URL bruter initialized.
 ```
 
-##Jam DNS of LAN range/IP address
+##overthrow the DNS of LAN range/IP address
 
 > It can be quite useful overthrow the DNS to force the administrator to connect with his credentials to the HTTP server of the router to check what's happening while the sniffer 80 is running kk.
 
@@ -104,6 +104,6 @@ pythem> arpspoof start
 [*] Setting the packet forwarding.
 [+] ARP spoofing initialized.
 pythem> dos mitmdrop
-[+] Man-in-the-middle DNS jammer initialized.
+[+] Man-in-the-middle DNS drop initialized.
 pythem> sniff http
 ```
