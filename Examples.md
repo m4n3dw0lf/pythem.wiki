@@ -105,4 +105,5 @@ pythem> arpspoof start
 [+] ARP spoofing initialized.
 pythem> dos mitmdrop
 [+] Man-in-the-middle packet dropping initialized.
+pythem> sniff http
 ```
