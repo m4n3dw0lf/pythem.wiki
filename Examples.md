@@ -94,6 +94,8 @@
 
 ##Jam DNS of LAN range/IP address
 
+> It can be quite useful overthrow the DNS to force the administrator to connect with his credentials to the HTTP server of the router while the sniffer is running
+
 ```
 pythem> set interface wlan0
 pythem> set gateway 192.168.1.1
