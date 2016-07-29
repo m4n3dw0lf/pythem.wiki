@@ -17,6 +17,11 @@
   - target
   - file
   - arpmode
+  - domain
+  - redirect
+  - script
+  - filter
+
 
   examples:
 ```
