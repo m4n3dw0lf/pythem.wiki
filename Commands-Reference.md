@@ -69,6 +69,8 @@
 ```
    arpspoof start
    arpspoof stop
+   arpspoof status
+
 ```
 
 - **dnsspoof**:		Start a dnsspoofing attack.
@@ -84,6 +86,8 @@
 ```
    pythem> dnsspoof start
    pythem> dnsspoof stop
+   pythem> dnsspoof status
+
 ```
 
 - **inject**:           Start a web server with a script to inject
