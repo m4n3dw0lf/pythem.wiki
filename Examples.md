@@ -29,7 +29,8 @@
   [+] Iptables redefined.
   [+] ARP spoofing initialized.
   pythem> dnsspoof start
-  [+] Domain to be spoofed: www.google.com
+  [!] Type all to spoof all domains
+  [+] Domain to be spoofed: www.domainame.com
   [+] Default address to redirect is:192.168.0.6 do you want to change?[y/n]n
   [+] DNS spoofing initialized.
   pythem> sniff dns
