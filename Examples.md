@@ -104,9 +104,8 @@ pythem> arpspoof start
 [*] Iptables redefined
 [*] Setting the packet forwarding.
 [+] ARP spoofing initialized.
-pythem> dos mitmdrop
+pythem> dos dnsdrop
 [+] Man-in-the-middle DNS drop initialized.
-pythem> sniff http
 ```
 
 ##Redirect all possible DNS queries to host
