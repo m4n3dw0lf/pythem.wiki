@@ -126,13 +126,17 @@
 
  arguments:
 
-  - mitmdrop     > Start to drop DNS queries that pass through man-in-the-middle traffic.
+  - dnsdrop     > Start to drop DNS queries that pass through man-in-the-middle traffic.
 
    > ARP spoofing need to be initialized to block the network of the target IP address or Range.
+
+  - synflood    > Start a SYN flood attack on target host, default port = 80, set port to change.
 
   examples:
 ```
    pythem> dos mitmdrop
+
+   pythem> dos synflood
 
    pythem> dos stop      (Stop any kind of Denial of Service attack already initialized.)
 ```
