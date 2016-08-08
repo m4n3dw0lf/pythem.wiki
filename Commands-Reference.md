@@ -134,7 +134,7 @@
 
   examples:
 ```
-   pythem> dos mitmdrop
+   pythem> dos dnsdrop
 
    pythem> dos synflood
 
