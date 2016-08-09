@@ -52,6 +52,9 @@
    [+] Scan mode:
 	   or
    pythem> scan tcp
+
+   pythem> scan manual
+   [+] Enter the port, ports (separated by commas): 21,22,25,80
 ```
 
 - **arpspoof**:		Start or stop an arpspoofing attack.
