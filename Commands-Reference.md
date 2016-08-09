@@ -49,7 +49,7 @@
 ```
    pythem> scan
    [*] Select one scan mode, options = tcp/arp/manual
-   [+] Scan mode:
+   [+] Scan mode: arp
 	   or
    pythem> scan tcp
 
