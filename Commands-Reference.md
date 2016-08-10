@@ -104,7 +104,6 @@
   example:
 ```
    pythem> hstsbypass
-   pythem> sniff http
 ```
 
 - **inject**:           Start a web server with a script to inject
