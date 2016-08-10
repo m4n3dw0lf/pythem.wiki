@@ -95,7 +95,9 @@
 
 - **hstsbypass**:       Start sslstrip+ and dns2proxy
 
- > by:LeonardoNve && M.Marlinspike _|	     |_by:LeonardNve
+ > SSLstrip+ by: [LeonardoNve](https://github.com/LeonardoNve) && [M.Marlinspike](https://github.com/moxie0)   
+
+ > DNS2Proxy by: [LeonardNve](https://github.com/LeonardoNve)
 
  > Should be called after an ARP spoofing attack has been started
 
