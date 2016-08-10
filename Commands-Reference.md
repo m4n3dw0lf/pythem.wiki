@@ -93,6 +93,18 @@
 
 ```
 
+- **hstsbypass**:       Start sslstrip+ and dns2proxy
+
+ > by:LeonardoNve && M.Marlinspike _|	     |_by:LeonardNve
+
+ > Should be called after an ARP spoofing attack has been started
+
+  example:
+```
+   pythem> hstsbypass
+   pythem> sniff http
+```
+
 - **inject**:           Start a web server with a script to inject
 
  > Should be used after a arpspoof has been started
