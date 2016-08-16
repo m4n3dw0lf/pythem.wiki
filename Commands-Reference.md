@@ -147,6 +147,7 @@
    > ARP spoofing need to be initialized to block the network of the target IP address or Range.
 
   - synflood    > Start a SYN flood attack on target host, default port = 80, set port to change.
+  - udpflood    > Start a UDP flood attack on target host, default port = 80, set port to change.
 
   examples:
 ```
