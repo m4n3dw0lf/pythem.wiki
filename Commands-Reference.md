@@ -49,7 +49,7 @@
 
  - **tcp**
  - **arp**
- - **manualport**
+ - **manual**
 
   examples:
 ```
