@@ -45,6 +45,8 @@
 
  > Should be called after setting interface and target
 
+ > Targets can be IP addresses or network ranges with CIDR
+
  arguments:
 
  - **tcp**
