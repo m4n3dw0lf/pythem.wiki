@@ -41,7 +41,7 @@
 ## SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)
 
 
-- **scan**:		Make a tcp/manualport/arp scan.
+- **scan**:		Make a tcp(significant-ports)/manual(port)/arp(layer-2) scan.
 
  > Should be called after setting interface and target
 
