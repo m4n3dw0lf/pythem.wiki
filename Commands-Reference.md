@@ -112,6 +112,13 @@
    pythem> hstsbypass
 ```
 
+- **harvest**           Harvest credentials in sslstrip log.
+
+  example:
+```
+   pythem> harvest
+```
+
 - **inject**:           Start a web server with a script to inject
 
  > Should be used after a arpspoof has been started
@@ -156,6 +163,7 @@
 
   - **synflood**    > Start a SYN flood attack on target host, default port = 80, set port to change.
   - **udpflood**    > Start a UDP flood attack on target host, default port = 80, set port to change.
+  - **icmpsmurf**   > Start a ICMP smurf attack on target host. send echo-requests with target address as source.
 
   examples:
 ```
