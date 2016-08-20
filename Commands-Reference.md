@@ -114,7 +114,7 @@
    pythem> hstsbypass
 ```
 
-- **harvest**           Harvest credentials inside file, default file: sslstrip.log
+- **harvest**:          Harvest credentials inside file, default file: sslstrip.log
 
   example:
 ```
