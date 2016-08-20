@@ -12,7 +12,7 @@
   [+] Iptables redefined.
   [+] ARP spoofing initialized.
   pythem> sniff
-  [+] Enter the filter: http
+  [+] Enter the filter: core
 ```
 
 ##ARP+DNS spoof - fake page redirect to credential harvester
@@ -33,7 +33,7 @@
   [+] Domain to be spoofed: www.domainame.com
   [+] Default address to redirect is:192.168.0.6 do you want to change?[y/n]n
   [+] DNS spoofing initialized.
-  pythem> sniff dns
+  pythem> sniff core
 ```
 ## Bypass HSTS - Strip SSL
 
@@ -50,7 +50,7 @@
           |_by: LeonardoNve && M.Marlinspike
   [*] DNS2Proxy initialized
           |_by: LeonardoNve
-  pythem> sniff http
+  pythem> sniff core
 ```
 
 ##Man-in-the-middle inject BeEF hook
