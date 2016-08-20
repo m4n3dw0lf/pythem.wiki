@@ -114,7 +114,7 @@
    pythem> hstsbypass
 ```
 
-- **harvest**           Harvest credentials in sslstrip log.
+- **harvest**           Harvest credentials inside file, default file: sslstrip.log
 
   example:
 ```
@@ -144,6 +144,7 @@
 
   - **http**
   - **dns**
+  - **core** | You need to try this!
 
 > All filters or none filter pass through the PytheM custom filter to minimize redundancy.
 
