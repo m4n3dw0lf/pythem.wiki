@@ -169,7 +169,7 @@
   - **teardrop**    > Start a UDP teardrop fragmentation attack.
   - **icmpflood**   > Start a ICMP flood attack on target host.
   - **icmpsmurf**   > Start a ICMP smurf attack on target host. send echo-requests with target address as source.
-  - **dhcpstarvation** > Start a DHCP starvation attack on network DHCP server. Multiple spoofed mac dhcp discovers.
+  - **dhcpstarvation** > Start a DHCP starvation attack on network DHCP server. Multiple spoofed MAC dhcp discovers.
 
   examples:
 ```
