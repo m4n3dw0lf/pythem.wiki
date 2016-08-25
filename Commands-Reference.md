@@ -114,13 +114,6 @@
    pythem> hstsbypass
 ```
 
-- **harvest**:          Harvest credentials inside file, default file: sslstrip.log
-
-  example:
-```
-   pythem> harvest
-```
-
 - **inject**:           Start a web server with a script to inject
 
  > Should be used after a arpspoof has been started
@@ -357,6 +350,14 @@ example:
    pythem> geoip
 	  or
    pythem> geoip 8.8.8.8 (without setting target)
+```
+
+
+- **harvest**:          Harvest credentials inside file that was set, default file: sslstrip.log
+
+  example:
+```
+   pythem> harvest
 ```
 
 
