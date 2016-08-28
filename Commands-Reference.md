@@ -160,7 +160,9 @@
   - **synflood**    > Start a SYN flood attack on target host, default port = 80, set port to change.
   - **udpflood**    > Start a UDP flood attack on target host, default port = 80, set port to change.
   - **teardrop**    > Start a UDP teardrop fragmentation attack.
+  - **land**        > Start a LAND attack on target address, default port = 80, set port to change.
   - **icmpflood**   > Start a ICMP flood attack on target host.
+  - **pingofdeath** > Start a ping of death (P.O.D) attack on target address.
   - **icmpsmurf**   > Start a ICMP smurf attack on target host. send echo-requests with target address as source.
   - **dhcpstarvation** > Start a DHCP starvation attack on network DHCP server. Multiple spoofed MAC dhcp discovers.
 
