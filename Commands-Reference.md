@@ -165,6 +165,7 @@
   - **pingofdeath** > Start a ping of death (P.O.D) attack on target address.
   - **icmpsmurf**   > Start a ICMP smurf attack on target host. send echo-requests with target address as source.
   - **dhcpstarvation** > Start a DHCP starvation attack on network DHCP server. Multiple spoofed MAC dhcp discovers.
+  - **dnsamplification** > Start a DNS amplification attack on target address with given DNS servers to amplificate.
 
   examples:
 ```
