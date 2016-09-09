@@ -169,7 +169,7 @@
 
   examples:
 ```
-   pythem> dos dnsdrop
+   pythem> dos dnsdrop help
 
    pythem> dos synflood
 ```
