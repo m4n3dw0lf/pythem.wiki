@@ -35,7 +35,7 @@
   [+] DNS spoofing initialized.
   pythem> sniff core
 ```
-##Man-in-the-middle Bypass HSTS - Strip SSL
+##Man-in-the-middle bypass HSTS - Strip SSL
 
 ```
   pythem> set interface wlan0
