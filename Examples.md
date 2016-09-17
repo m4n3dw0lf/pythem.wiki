@@ -1,6 +1,6 @@
 #Examples
 
-##ARP spoofing - Man-in-the-middle HTTP
+##ARP spoofing - Man-in-the-middle
 
 ```  
   pythem> set interface
@@ -35,7 +35,7 @@
   [+] DNS spoofing initialized.
   pythem> sniff core
 ```
-## Bypass HSTS - Strip SSL
+##Man-in-the-middle Bypass HSTS - Strip SSL
 
 ```
   pythem> set interface wlan0
