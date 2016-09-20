@@ -111,8 +111,23 @@
 
   example:
 ```
+   pythem> arpspoof start
    pythem> hstsbypass
 ```
+
+- **bdfproxy**:         Start BDFProxy and Metasploit combo.
+
+> BDFProxy by: [JoshuaPitts](https://github.com/secretsquirrel)
+
+> Metasploit by: [Rapid7](https://github.com/rapid7)
+
+> Should be called after an ARP spoofing attack has been started
+
+  example:
+```
+   pythem> arpspoof start
+   pythem> bdfproxy
+``` 
 
 - **inject**:           Start a web server with a script to inject
 
