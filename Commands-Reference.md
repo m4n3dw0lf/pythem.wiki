@@ -117,11 +117,11 @@
 
 - **bdfproxy**:         Start BDFProxy and Metasploit combo.
 
-> BDFProxy by: [JoshuaPitts](https://github.com/secretsquirrel)
+ > BDFProxy by: [JoshuaPitts](https://github.com/secretsquirrel)
 
-> Metasploit by: [Rapid7](https://github.com/rapid7)
+ > Metasploit by: [Rapid7](https://github.com/rapid7)
 
-> Should be called after an ARP spoofing attack has been started
+ > Should be called after an ARP spoofing attack has been started
 
   example:
 ```
