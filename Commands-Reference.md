@@ -75,6 +75,8 @@
 
   - **start**
   - **stop**
+  - **status**
+  - **help**
 
   examples:
 ```
@@ -84,6 +86,22 @@
 
 ```
 
+- **dhcpspoof**:       Start a DHCP ACK Injection spoofing attack.
+
+ > If the real DHCP server ACK is faster than your host the spoofing will not work, check it with the sniffer
+
+ arguments:
+
+  - **start**
+  - **stop**
+  - **status**
+  - **help**
+
+  example:
+```
+   pythem> dhcpspoof start
+```
+
 - **dnsspoof**:		Start a dnsspoofing attack.
 
  > Should be called after an arpspoofing attack has been started
@@ -91,7 +109,9 @@
  arguments:
 
   - **start**
-  - **stop**  
+  - **stop**
+  - **status**
+  - **help**  
 
   examples:
 ```
@@ -137,6 +157,8 @@
 
   - **start**
   - **stop**
+  - **status**
+  - **help**
 
   examples:
 ```
