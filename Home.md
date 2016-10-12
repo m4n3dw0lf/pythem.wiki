@@ -2,11 +2,11 @@
 
 PytheM is a python multi-purpose pentest framework. It has been developed in the hope that it will be useful and I don't take responsibility for any misapplication of it. Only runs on GNU/Linux OS.
 
-#Installation
+##Installation
 
 - [Installation guide](https://github.com/m4n3dw0lf/PytheM/wiki/Installation#installation)
 
-# Examples
+##Examples
 
 - [ARP spoofing - Man-in-the-middle](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#arp-spoofing---man-in-the-middle).
 - [Man-in-the-middle HSTS bypass - Strip SSL](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#man-in-the-middle-hsts-bypass---strip-ssl)
@@ -19,12 +19,12 @@ PytheM is a python multi-purpose pentest framework. It has been developed in the
 - [Overthrow the DNS of LAN range/IP address](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#overthrow-the-dns-of-lan-rangeip-address)
 - [Redirect all possible DNS queries to host](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#redirect-all-possible-dns-queries-to-host)
 
-# Exploit Development with PytheM
+##Exploit Development with PytheM
 
 - [Exploit Development 1: Overwriting Instruction Pointer](https://github.com/m4n3dw0lf/PytheM/wiki/Exploit-development#exploit-development-1-overwriting-instruction-pointer)
 - [Exploit Development 2: Ret2libc](https://github.com/m4n3dw0lf/PytheM/wiki/Exploit-development#exploit-development-2-ret2libc)
 
-# Commands Reference
+##Commands Reference
 
 - [SECTION - CORE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---core)
 - [SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---network-man-in-the-middle-and-denial-of-service-dos)
