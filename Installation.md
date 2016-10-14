@@ -24,4 +24,4 @@
 - $sudo pip install -r requirements.txt 
 
 Now you are ready to rock:<br /> 
-- $sudo ./pythem
+- $sudo ./pythem.py
