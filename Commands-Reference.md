@@ -235,7 +235,7 @@
 
 - **packetdisplay** [num]:	Display the full content of index selected packet.
 
-- **packetload** [num]:		Display the payload of index selected packet.
+- **filter** <string/layer>:	Run a custom filter in the packets.
 
 
 ## SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING
