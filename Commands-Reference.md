@@ -213,7 +213,7 @@
 
 - **pforensic**:	Start a packet-analyzer
 
- > Should be called after setting interface and  a file with a .pcap file
+ > Should be called after setting file with a .pcap file
 
   examples:
 ```
@@ -228,14 +228,13 @@
 
 - **exit/quit**:		Return to pythem
 
-
 - **show**:			Display all the packets and their index numbers.
 
 - **conversations**:		Display pictogram with conversations between hosts from the analyzed file.
 
 - **packetdisplay** [num]:	Display the full content of index selected packet.
 
-- **filter** <string/layer>:	Run a custom filter in the packets.
+- **filter** [string/layer]:	Run a custom filter in the packets.
 
 
 ## SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING
