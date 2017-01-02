@@ -121,33 +121,14 @@
 
 ```
 
-- **hstsbypass**:       Start sslstrip+ and dns2proxy
+- **hstsbypass**:       Start sslkill module
 
- > SSLstrip+ by: [LeonardoNve](https://github.com/LeonardoNve) && [M.Marlinspike](https://github.com/moxie0)   
-
- > DNS2Proxy by: [LeonardoNve](https://github.com/LeonardoNve)
-
- > Should be called after an ARP spoofing attack has been started
+ > Should be called after a target, gateway and interface have been set.
 
   example:
 ```
-   pythem> arpspoof start
    pythem> hstsbypass
 ```
-
-- **bdfproxy**:         Start BDFProxy and Metasploit combo.
-
- > BDFProxy by: [JoshuaPitts](https://github.com/secretsquirrel)
-
- > Metasploit by: [Rapid7](https://github.com/rapid7)
-
- > Should be called after an ARP spoofing attack has been started
-
-  example:
-```
-   pythem> arpspoof start
-   pythem> bdfproxy
-``` 
 
 - **inject**:           Start a web server with a script to inject
 
@@ -390,15 +371,6 @@ example:
 	  or
    pythem> geoip 8.8.8.8 (without setting target)
 ```
-
-
-- **harvest**:          Harvest credentials inside file that was set, default file: sslstrip.log
-
-  example:
-```
-   pythem> harvest
-```
-
 
 - **decode/encode**:	Decode or encode a string with a chosen pattern
 
