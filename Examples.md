@@ -138,7 +138,8 @@ pythem> sniff core
 ##Redirect all possible DNS queries to host
 
 > Tip: start apache2 or any other web server with your best hax0r3d html message.
-
+> If your network pass through a proxy you can add the rule
+ > iptables -t nat -A PREROUTING -p <PROXY_PORT> -j REDIRECT --to-ports 80
 ```
 pythem> set interface wlan0
 pythem> set gateway 10.0.0.1
