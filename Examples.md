@@ -140,6 +140,7 @@ pythem> sniff core
 > Tip: start apache2 or any other web server with your best hax0r3d html message.
 
 > If your network pass through a proxy you can add the rule:
+
 > iptables -t nat -A PREROUTING -p <PROXY_PORT> -j REDIRECT --to-ports 80
 ```
 pythem> set interface wlan0
