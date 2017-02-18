@@ -141,7 +141,7 @@ pythem> sniff core
 
 > If your network pass through a proxy you can add the rule:
 
-> iptables -t nat -A PREROUTING -p <PROXY_PORT> -j REDIRECT --to-ports 80
+> iptables -t nat -A PREROUTING -p tcp --dport PROXY_PORT -j REDIRECT --to-ports 80
 ```
 pythem> set interface wlan0
 pythem> set gateway 10.0.0.1
