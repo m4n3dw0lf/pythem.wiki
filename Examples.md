@@ -1,6 +1,6 @@
-#Examples
+# Examples
 
-##ARP spoofing - Man-in-the-middle
+## ARP spoofing - Man-in-the-middle
 
 ```  
   pythem> set interface
@@ -15,7 +15,7 @@
   [+] Enter the filter: core
 ```
 
-##ARP+DNS spoof - fake page redirect to credential harvester
+## ARP+DNS spoof - fake page redirect to credential harvester
 
 - use SET or any other site cloner to clone the site of your choice and host in the apache2 
 
@@ -36,7 +36,7 @@
   pythem> sniff core
 ```
 
-##Man-in-the-middle DHCP spoofing - DHCP ACK Injection
+## Man-in-the-middle DHCP spoofing - DHCP ACK Injection
 
 ```
   pythem> dhcpspoof start
@@ -50,7 +50,7 @@
   pythem> sniff core
 ```
 
-##Man-in-the-middle HSTS bypass - Strip SSL
+## Man-in-the-middle HSTS bypass - Strip SSL
 
 ```
   pythem> set interface wlan0
@@ -62,7 +62,7 @@
   pythem> sniff core
 ```
 
-##Man-in-the-middle inject BeEF hook
+## Man-in-the-middle inject BeEF hook
   
   - Start BeEF xss framework and get the hook script url
 
@@ -81,7 +81,7 @@
   [+] Script Injected on:  ('192.168.1.8', 34310)
 ```
 
-##SSH Brute-Force attack
+## SSH Brute-Force attack
 
 ```
   pythem> service ssh start
@@ -92,7 +92,7 @@
   [+] Enter the username to bruteforce: anon123
 ```
 
-##Web page formulary brute-force
+## Web page formulary brute-force
 
 - First get the source of the web page formulary and get the id= value of the login and password.
 - Show the redirect results of the attempt so if goes to a different page may have worked.
@@ -109,7 +109,7 @@
   [+] Enter the username to brute-force the formulary: root
 ```
 
-##URL content buster
+## URL content buster
 
 ```
   pythem> set target
@@ -119,7 +119,7 @@
   [+] Content URL bruter initialized.
 ```
 
-##Overthrow the DNS of LAN range/IP address
+## Overthrow the DNS of LAN range/IP address
 
 > Can be useful overthrow the DNS to force the administrator connection with his credentials in the HTTP server of the router to check what's happening while the sniffer is running kk.
 
@@ -135,7 +135,7 @@ pythem> dos dnsdrop
 pythem> sniff core
 ```
 
-##Redirect all possible DNS queries to host
+## Redirect all possible DNS queries to host
 
 > Tip: start apache2 or any other web server with your best hax0r3d html message.
 
