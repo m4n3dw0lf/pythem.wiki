@@ -284,6 +284,13 @@
    xploit> encode hex
 ```
 
+- **shellcode**:	Get the shellcode of executable file
+
+ examples:
+```
+   xploit> shellcode compiled_program
+```
+
 - **search**:		Automatically search for instructions or opcode in the binary executable.
 
  parameters:
