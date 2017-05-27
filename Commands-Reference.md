@@ -2,13 +2,13 @@
 
 ## SECTION - CORE 
 
-- **help**:	        Print the help message.
+### help:	        Print the help message.
 
 
-- **exit/quit**:	Leave the program.
+### exit/quit:	        Leave the program.
 
 
-- **set**:		Set a variable's value.
+### set:		Set a variable's value.
 
  arguments:
 
@@ -30,7 +30,7 @@
    pythem> set interface wlan0
 ```
 
-- **print**:	       Print a variable's value.
+###print:	       Print a variable's value.
 
   examples:
 ```
@@ -40,7 +40,7 @@
 ## SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)
 
 
-- **scan**:		Make a tcp(significant-ports)/manual(port)/arp(layer-2) scan.
+###scan:	       Make a tcp(significant-ports)/manual(port)/arp(layer-2) scan.
 
  > Should be called after setting interface and target
 
@@ -64,7 +64,7 @@
    [+] Enter the port, ports (separated by commas): 21,22,25,80
 ```
 
-- **arpspoof**:		Start or stop an arpspoofing attack.
+###arpspoof:		Start or stop an arpspoofing attack.
 
  arguments:
 
@@ -81,7 +81,7 @@
 
 ```
 
-- **dhcpspoof**:       Start a DHCP ACK Injection spoofing attack.
+### dhcpspoof:       Start a DHCP ACK Injection spoofing attack.
 
  > If the real DHCP server ACK is faster than your host the spoofing will not work, check it with the sniffer
 
