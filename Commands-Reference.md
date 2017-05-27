@@ -40,7 +40,7 @@
 ## SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)
 
 
-###scan:	       Make a tcp(significant-ports)/manual(port)/arp(layer-2) scan.
+### scan:	       Make a tcp(significant-ports)/manual(port)/arp(layer-2) scan.
 
  > Should be called after setting interface and target
 
@@ -64,7 +64,7 @@
    [+] Enter the port, ports (separated by commas): 21,22,25,80
 ```
 
-###arpspoof:		Start or stop an arpspoofing attack.
+### arpspoof:		Start or stop an arpspoofing attack.
 
  arguments:
 
@@ -97,7 +97,7 @@
    pythem> dhcpspoof start
 ```
 
-- **dnsspoof**:		Start a dnsspoofing attack.
+###dnsspoof:		Start a dnsspoofing attack.
 
  > Should be called after an arpspoofing attack has been started
 
@@ -116,7 +116,7 @@
 
 ```
 
-- **hstsbypass**:       Start sslkill module
+###hstsbypass:       Start sslkill module
 
  > Should be called after a target, gateway and interface have been set.
 
@@ -125,7 +125,7 @@
    pythem> hstsbypass
 ```
 
-- **inject**:           Start a web server with a script to inject
+###inject:           Start a web server with a script to inject
 
  > Should be used after a arpspoof has been started
 
@@ -142,7 +142,7 @@
    pythem> inject stop
 ```
 
-- **sniff**:		Start sniffing packets.
+###sniff:		Start sniffing packets.
 
  > Should be called after setting an interface
 
@@ -162,7 +162,7 @@
    [+] Enter the filter: port 1337 and host 10.0.1.5  (tcpdump-like format)
 ```
 
-- **dos**:              Start a Denial of Service attack (DOS).
+###dos:              Start a Denial of Service attack (DOS).
 
  arguments:
 
@@ -187,7 +187,7 @@
    pythem> dos synflood
 ```
 
-- **pforensic**:	Start a packet-analyzer
+###pforensic:	   Start a packet-analyzer
 
  > Should be called after setting file with a .pcap file
 
@@ -198,25 +198,25 @@
 ```
 ### PFORENSIC COMMANDS REFERENCE
 
-- **help**:   			Print the help message
+###help:   			Print the help message
 
-- **clear**:			Clean the screen, same as GNU/Linux OS "clear"
+###clear:			Clean the screen, same as GNU/Linux OS "clear"
 
-- **exit/quit**:		Return to pythem
+###exit/quit:		        Return to pythem
 
-- **show**:			Display all the packets and their index numbers.
+###show:			Display all the packets and their index numbers.
 
-- **conversations**:		Display pictogram with conversations between hosts from the analyzed file.
+###conversations:		Display pictogram with conversations between hosts from the analyzed file.
 
-- **packetdisplay** [num]:	Display the full content of index selected packet.
+###packetdisplay [num]:	        Display the full content of index selected packet.
 
-- **filter** [string/layer]:	Run a custom filter in the packets.
+###filter [string/layer]:	Run a custom filter in the packets.
 
 
 ## SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING
 
 
-- **xploit**:		Interactive stdin or tcp exploit development shell
+###xploit:		Interactive stdin or tcp exploit development shell
 
  > The stdin argument should be called after setting file
  
@@ -241,16 +241,16 @@
 
 ### XPLOIT COMMANDS REFERENCE
 
-- **help**:		Print this help message.
+###help:		Print this help message.
 
 
-- **clear**:		Clean the screen, same as GNU/Linux OS "clear".
+###clear:		Clean the screen, same as GNU/Linux OS "clear".
 
 
-- **exit/quit**:	Return to pythem.
+###exit/quit:	        Return to pythem.
 
 
-- **set**:		Set the variables values.
+###set:		Set the variables values.
 
  parameters:
 
@@ -276,7 +276,7 @@
    xploit> print offset
 ```
 
-- **decode/encode**:    Decode or encode a string with a chosen pattern.
+###decode/encode:    Decode or encode a string with a chosen pattern.
 
   examples:
 ```
@@ -284,7 +284,7 @@
    xploit> encode hex
 ```
 
-- **shellcode**:	Get the shellcode of executable file
+###shellcode:	Get the shellcode of executable file
 
  examples:
 ```
@@ -312,14 +312,14 @@
    [+] Find: ffe4
 ```
 
-- **xploit**:		Run the exploit after all the settings.
+###xploit:		Run the exploit after all the settings.
 
   example:
 ```
    xploit> xploit
 ```
 
-- **fuzz**:		Start fuzzing on subject.
+###fuzz:		Start fuzzing on subject.
 
  > If file is passed to xploit will fuzz stdin
 
@@ -344,7 +344,7 @@ example:
 ## SECTION - BRUTE-FORCE
 
 
-- **brute**:	Start a brute-force attack.
+###brute:	Start a brute-force attack.
 
  > Should be called after setting a target and a word-list file path
 
@@ -363,7 +363,7 @@ example:
 ## SECTION - UTILS
 
 
-- **geoip**:		Approximately geolocate the location of an IP address.
+###geoip:		Approximately geolocate the location of an IP address.
 
  > Should be called after setting target (ip address)
 
@@ -374,7 +374,7 @@ example:
    pythem> geoip 8.8.8.8 (without setting target)
 ```
 
-- **decode/encode**:	Decode or encode a string with a chosen pattern
+###decode/encode:	Decode or encode a string with a chosen pattern
 
   examples:
 ```
@@ -385,7 +385,7 @@ example:
    [*] String to be encoded:
 ```
 
-- **cookiedecode**:	Decode a base64 url encoded cookie value.
+###cookiedecode:	Decode a base64 url encoded cookie value.
 
   example:
 ```
