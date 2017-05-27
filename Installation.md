@@ -2,7 +2,8 @@
 
 ## Dependencies
  - build-essential 
- - python-dev 
+ - python-dev
+ - python-capstone
  - libnetfilter-queue-dev
  - libffi-dev 
  - libssl-dev 
@@ -11,7 +12,7 @@
 ## Installation
 ```
 $sudo apt-get update
-$sudo apt-get install build-essential python-dev tcpdump
+$sudo apt-get install build-essential python-dev tcpdump python-capstone
 $sudo apt-get install libnetfilter-queue-dev libffi-dev libssl-dev
 $sudo git clone https://github.com/m4n3dw0lf/PytheM
 $cd PytheM
