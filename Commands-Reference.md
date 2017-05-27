@@ -228,7 +228,7 @@
  
   examples:
 ```
-   pythem> set file ./exec
+   pythem> set file exec
 
    pythem> xploit stdin
            or
