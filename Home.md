@@ -62,6 +62,7 @@ PytheM is a python multi-purpose pentest framework. It has been developed in the
     - [shellcode](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#shellcode)
     - [search](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#search)
     - [xploit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#xploit-1)
+    - [cheatsheet](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#cheatsheet)
     - [fuzz](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#fuzz)
 
 #### SECTION - BRUTE-FORCE<br>
