@@ -1,13 +1,11 @@
 # Commands Reference
 **Index**
-- [SECTION - CORE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---core)
+  SECTION - CORE
   - [help](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#help)
   - [exit/quit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#exitquit)
   - [set](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#set)
   - [print](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#print)
-- [SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)](https://github.com/m4n3dw0lf/PytheM
-/wiki/Commands-Reference#section---network-man-in-the-middle-and-denial-of-service-dos)
-  - [scan](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#scan)
+  SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)
   - [arpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#arpspoof)
   - [dhcpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dhcpspoof)
   - [dnsspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dnsspoof)
@@ -16,8 +14,29 @@
   - [sniff](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#sniff)
   - [dos](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dos)
   - [pforensic](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#pforensic)
-    - [PFORENSIC COMMANDS REFERECE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#pforensic-commands-reference)
+    PFORENSIC COMMANDS REFERECE
     - [help](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#help-1)
+    - [clear](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#clear)
+    - [exit/quit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#exitquit-1)
+    - [show](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#show)
+    - [conversations](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#conversations)
+    - [packetdisplay](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#packetdisplay-num)
+    - [filter](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#filter-stringlayer)
+  SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING
+  - [xploit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#xploit)
+    XPLOIT COMMANDS REFERENCE
+    - [help](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#help-2)
+    - [clear](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#clear-1)
+    - [exit/quit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#exitquit-2)
+    - [set](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#set-1)
+    - [decode/encode](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#decodeencode)
+    - [shellcode](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#shellcode)
+    - [search](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#search)
+
+
+
+
+
 ## SECTION - CORE 
 
 ### help:
