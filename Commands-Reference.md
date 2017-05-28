@@ -1,11 +1,11 @@
 # Commands Reference
 **Index**
-  <br>SECTION - CORE<br>
+<br>SECTION - CORE<br>
   - [help](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#help)
   - [exit/quit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#exitquit)
   - [set](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#set)
   - [print](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#print)
-  <br>SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)<br>
+<br>SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)<br>
   - [arpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#arpspoof)
   - [dhcpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dhcpspoof)
   - [dnsspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dnsspoof)
@@ -22,7 +22,7 @@
     - [conversations](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#conversations)
     - [packetdisplay](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#packetdisplay-num)
     - [filter](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#filter-stringlayer)
-  <br>SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING<br>
+<br>SECTION - EXPLOIT DEVELOPMENT AND REVERSE ENGINEERING<br>
   - [xploit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#xploit)
     <br>XPLOIT COMMANDS REFERENCE<br>
     - [help](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#help-2)
@@ -32,6 +32,14 @@
     - [decode/encode](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#decodeencode)
     - [shellcode](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#shellcode)
     - [search](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#search)
+    - [xploit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#xploit-1)
+    - [fuzz](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#fuzz)
+<br>SECTION - BRUTE-FORCE<br>
+  - [brute](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#brute)
+<br>SECTION - UTILS<br>
+  - [geoip](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#geoip)
+  - [decode/encode](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#decodeencode-1)
+  - [cookiedecode](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#cookiedecode)
 
 
 
