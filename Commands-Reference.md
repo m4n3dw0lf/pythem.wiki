@@ -1,5 +1,3 @@
-# Commands Reference
-
 ## SECTION - CORE 
 
 ### help:
