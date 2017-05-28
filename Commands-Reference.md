@@ -1,5 +1,8 @@
 # Commands Reference
-
+**Index**
+- [SECTION - CORE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---core)
+  - [scan](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#scan)
+- [SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---network-man-in-the-middle-and-denial-of-service-dos)
 ## SECTION - CORE 
 
 ### help:
