@@ -346,6 +346,13 @@ Run the exploit after all the settings.
    xploit> xploit
 ```
 
+### cheatsheet:
+Display a GDB cheatsheet ;).
+  example:
+```
+   xploit> cheatsheet
+```
+
 ### fuzz:
 Start fuzzing on subject.
 
