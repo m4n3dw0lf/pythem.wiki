@@ -1,8 +1,23 @@
 # Commands Reference
 **Index**
 - [SECTION - CORE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---core)
+  - [help](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#help)
+  - [exit/quit](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#exitquit)
+  - [set](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#set)
+  - [print](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#print)
+- [SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)](https://github.com/m4n3dw0lf/PytheM
+/wiki/Commands-Reference#section---network-man-in-the-middle-and-denial-of-service-dos)
   - [scan](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#scan)
-- [SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#section---network-man-in-the-middle-and-denial-of-service-dos)
+  - [arpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#arpspoof)
+  - [dhcpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dhcpspoof)
+  - [dnsspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dnsspoof)
+  - [hstsbypass](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#hstsbypass)
+  - [inject](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#inject)
+  - [sniff](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#sniff)
+  - [dos](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dos)
+  - [pforensic](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#pforensic)
+    - [PFORENSIC COMMANDS REFERECE](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#pforensic-commands-reference)
+    - [help](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#help-1)
 ## SECTION - CORE 
 
 ### help:
