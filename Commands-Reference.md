@@ -132,8 +132,8 @@ Start sslkill module
    pythem> hstsbypass
 ```
 
-### inject:
-Start a web server with a script to inject
+### redirect:
+Start a web server with a script to inject then redirect to original destination
 
  > Should be used after a arpspoof has been started
 
@@ -146,8 +146,8 @@ Start a web server with a script to inject
 
   examples:
 ```
-   pythem> inject start
-   pythem> inject stop
+   pythem> redirect start
+   pythem> redirect stop
 ```
 
 ### sniff:
