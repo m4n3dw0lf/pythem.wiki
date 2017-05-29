@@ -38,7 +38,7 @@ PytheM is a python multi-purpose pentest framework. It has been developed in the
   - [dhcpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dhcpspoof)
   - [dnsspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dnsspoof)
   - [hstsbypass](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#hstsbypass)
-  - [inject](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#inject)
+  - [redirect](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#redirect)
   - [sniff](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#sniff)
   - [dos](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dos)
   - [pforensic](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#pforensic)
