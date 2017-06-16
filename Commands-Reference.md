@@ -348,6 +348,7 @@ Run the exploit after all the settings.
 
 ### cheatsheet:
 Display a GDB cheatsheet ;).
+
   example:
 ```
    xploit> cheatsheet
