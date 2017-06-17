@@ -390,6 +390,7 @@ Start a brute-force attack.
   - **ssh**	> ip address as target
   - **url**	> url (with http:// or https://) as target
   - **form**	> url (with http:// or https://) as target
+  - **hash**    > hash as target
 
   examples:
 ```
