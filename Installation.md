@@ -22,7 +22,7 @@ Run with:
 $sudo ./pythem.py
 ```
 
-## Install globally on the system
+## Create a global executable on PATH
 ```
 cd pythem
 executable_path=$(echo $PATH | cut -d ":" -f 2)
