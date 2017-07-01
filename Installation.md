@@ -35,6 +35,7 @@ pythem
 ```
 
 ## Create a Desktop Shortcut
+![](https://github.com/m4n3dw0lf/pythem/blob/master/config/desktopicon-wiki.png)
 ```
 cd pythem
 cat <<EOT >> ~/.local/share/applications/pythem.desktop
