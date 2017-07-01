@@ -23,6 +23,7 @@ $sudo ./pythem.py
 ```
 
 ## Create a global executable on PATH
+![](https://github.com/m4n3dw0lf/pythem/blob/master/config/run_sample-wiki.png)
 ```
 cd pythem
 executable_path=$(echo $PATH | cut -d ":" -f 2)
