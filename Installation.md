@@ -21,3 +21,25 @@ $sudo pip install -r requirements.txt
 Run with:
 $sudo ./pythem.py
 ```
+
+## Install globally on the system
+```
+cd pythem
+executable_path=$(echo $PATH | cut -d ":" -f 2)
+echo "cd $PWD && sudo ./pythem.py" | sudo tee --append $executable_path/pythem
+sudo chmod +x $executable_path/pythem
+```
+
+## Create a Desktop Shortcut
+```
+cd pythem
+cat <<EOT >> ~/.local/share/applications/pythem.desktop
+[Desktop Entry]
+Name=pythem
+Exec=pythem
+StartupNotify=true
+Terminal=true
+Type=Application
+Icon=$PWD/config/pythemico.png
+EOT
+```
