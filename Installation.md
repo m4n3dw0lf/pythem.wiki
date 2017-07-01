@@ -29,6 +29,10 @@ executable_path=$(echo $PATH | cut -d ":" -f 2)
 echo "cd $PWD && sudo ./pythem.py" | sudo tee --append $executable_path/pythem
 sudo chmod +x $executable_path/pythem
 ```
+> pop a terminal and run with:
+```
+pythem
+```
 
 ## Create a Desktop Shortcut
 ```
