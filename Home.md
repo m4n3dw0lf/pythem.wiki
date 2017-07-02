@@ -1,6 +1,6 @@
 # pythem
 
-![](https://github.com/m4n3dw0lf/pythem/blob/master/config/pythem_sample.gif)
+![](https://github.com/m4n3dw0lf/pythem/blob/master/config/pythembg.png)
 
 ## Installation
 
