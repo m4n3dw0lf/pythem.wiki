@@ -26,12 +26,13 @@ sudo pip install -r requirements.txt
 
 ## Create a global executable on PATH
 ![](https://github.com/m4n3dw0lf/pythem/blob/master/config/run_sample-wiki.png)
+> Inside pythem directory execute the following commands:
 ```
 #!/bin/bash
 cd pythem
-executable_path=$(echo $PATH | cut -d ":" -f 2)
-echo "cd $PWD && sudo ./pythem.py" | sudo tee --append $executable_path/pythem
-sudo chmod +x $executable_path/pythem
+sudo touch /usr/bin/pythem
+echo "cd $PWD && sudo ./pythem.py" | sudo tee /usr/bin/pythem
+sudo chmod +x /usr/bin/pythem
 ```
 > pop a terminal and run with:
 ```
@@ -40,10 +41,10 @@ pythem
 
 ## Create a Desktop Shortcut
 ![](https://github.com/m4n3dw0lf/pythem/blob/master/config/desktopicon-wiki.png)
+> Inside pythem directory execute the following commands:
 ```
 #!/bin/bash
-cd pythem
-cat <<EOT >> ~/.local/share/applications/pythem.desktop
+cat <<EOT > ~/.local/share/applications/pythem.desktop
 [Desktop Entry]
 Name=pythem
 Exec=pythem
