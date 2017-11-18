@@ -1,6 +1,8 @@
-# Installation Guide
+# Installation Guides
 
-## Dependencies
+### Linux Installation
+
+#### Dependencies
  - build-essential 
  - python-dev
  - python-capstone
@@ -9,35 +11,52 @@
  - libssl-dev 
  - tcpdump
 
-## Installation
+#### Dependencies Installation
+
+> **NOTE:** Tested only with Debian-based distros, feel free to try the dependencies installation with **yum** or **zypper** if you use Redhat-like or SUSE-like.
+
 ```
-#!/bin/bash
 sudo apt-get update
 sudo apt-get install build-essential python-dev tcpdump python-capstone
 sudo apt-get install libnetfilter-queue-dev libffi-dev libssl-dev
-git clone https://github.com/m4n3dw0lf/pythem
-cd pythem
-sudo pip install -r requirements.txt 
-```
-> Run with:
-```
-./pythem.py
 ```
 
-## Create a global executable on PATH
-![](https://github.com/m4n3dw0lf/pythem/blob/master/config/run_sample-wiki.png)
-> Inside pythem directory execute the following commands:
+#### Installation
+
+- With **pip**:
+
 ```
-#!/bin/bash
+pip install pythem
+```
+
+- With **source**:
+
+```
+git clone https://github.com/m4n3dw0lf/pythem
 cd pythem
-sudo touch /usr/bin/pythem
-echo "cd $PWD && sudo ./pythem.py" | sudo tee /usr/bin/pythem
-sudo chmod +x /usr/bin/pythem
+sudo python setup.py install
 ```
-> pop a terminal and run with:
+
+#### Running
+
+- Call on a terminal (Requires **root** privileges):
+
 ```
-pythem
+$ sudo pythem
 ```
+
+<br><br>
+
+### Running as Docker container
+
+- Requires Docker
+
+```
+docker run -it --net=host --name pythem m4n3dw0lf/pythem
+```
+
+<br><br>
+
 
 ## Create a Desktop Shortcut
 ![](https://github.com/m4n3dw0lf/pythem/blob/master/config/desktopicon-wiki.png)
