@@ -401,19 +401,6 @@ Start a brute-force attack.
 
 ## SECTION - UTILS
 
-
-### geoip:
-Approximately geolocate the location of an IP address.
-
- > Should be called after setting target (ip address)
-
-  examples:
-```
-   pythem> geoip
-	  or
-   pythem> geoip 8.8.8.8 (without setting target)
-```
-
 ### decode/encode:
 Decode or encode a string with a chosen pattern
 
