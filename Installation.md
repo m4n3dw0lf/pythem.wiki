@@ -68,7 +68,7 @@ docker run -it --net=host --name pythem m4n3dw0lf/pythem
 
 
 ## Create a Desktop Shortcut
-![](https://github.com/m4n3dw0lf/pythem/blob/master/config/desktopicon-wiki.png)
+![](https://github.com/m4n3dw0lf/pythem/blob/master/img/desktopicon-wiki.png)
 > Inside pythem directory execute the following commands:
 ```
 #!/bin/bash
@@ -79,6 +79,6 @@ Exec=pythem
 StartupNotify=true
 Terminal=true
 Type=Application
-Icon=$PWD/config/pythemico.png
+Icon=$PWD/img/pythemico.png
 EOT
 ```
