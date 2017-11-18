@@ -1,4 +1,4 @@
-# Installation Guides
+# Installation Guide
 
 ### Linux Installation
 
@@ -36,6 +36,15 @@ git clone https://github.com/m4n3dw0lf/pythem
 cd pythem
 sudo python setup.py install
 ```
+
+- With **source** and **pip**:
+```
+git clone https://github.com/m4n3dw0lf/pythem
+cd pythem
+sudo python setup.py sdist
+pip install dist/*
+```
+
 
 #### Running
 
