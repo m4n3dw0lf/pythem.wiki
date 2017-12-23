@@ -122,16 +122,6 @@ Start a dnsspoofing attack.
 
 ```
 
-### hstsbypass:
-Start sslkill module
-
- > Should be called after a target, gateway and interface have been set.
-
-  example:
-```
-   pythem> hstsbypass
-```
-
 ### redirect:
 Start a web server with a script to inject then redirect to original destination
 
