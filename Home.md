@@ -18,6 +18,8 @@
 - [URL content buster](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#url-content-buster)
 - [Overthrow the DNS of LAN range/IP address](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#overthrow-the-dns-of-lan-rangeip-address)
 - [Redirect all possible DNS queries to host](https://github.com/m4n3dw0lf/PytheM/wiki/Examples#redirect-all-possible-dns-queries-to-host)
+- [Get Shellcode from binary](https://github.com/m4n3dw0lf/pythem/wiki/Examples#get-shellcode-from-binary)
+- []()
 
 ## Exploit Development with PytheM
 
