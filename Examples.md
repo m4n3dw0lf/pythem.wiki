@@ -155,13 +155,13 @@ xploit> shellcode assembly_shellcode
 \x50\x48\x31\xd2\x48\x31\xf6\x48\xbb\x2f\x62\x69\x6e\x2f\x2f\x73\x68\x53\x54\x5f\xb0\x3b\x0f\x05
 ```
 
-## Filter strings on .pcap files
+## Filter strings on pcap files
 ```
 pythem> set file
 [+] Enter the path to the file: pythem2017-12-24_17:44:39.pcap
 pythem> pforensic
 pforensic> filter string
-[+] String to search on packets (case sensitive): hakin9
+[+] String to search on packets (case sensitive): payload
 
 ------------------------[Packet n:629]------------------------
 
@@ -189,6 +189,6 @@ pforensic> filter string
         len       = 22
         chksum    = 0xfe29
 ###[ Raw ]###
-           load      = 'hello hakin9!\n'
+           load      = 'payload!\n'
 
 ```
