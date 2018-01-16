@@ -144,3 +144,51 @@ pythem> dnsspoof start
 [+] Default address to redirect is:10.0.0.3 do you want to change?[y/n]n
 [+] DNS spoofing initialized
 ```
+
+## Get shellcode from binary
+
+```
+pythem> xploit
+[*] Select xploit mode (or press enter to enter xploit console), options = stdin/tcp
+[+] Exploit mode:
+xploit> shellcode assembly_shellcode
+\x50\x48\x31\xd2\x48\x31\xf6\x48\xbb\x2f\x62\x69\x6e\x2f\x2f\x73\x68\x53\x54\x5f\xb0\x3b\x0f\x05
+```
+
+## Filter strings on .pcap files
+```
+pythem> set file
+[+] Enter the path to the file: pythem2017-12-24_17:44:39.pcap
+pythem> pforensic
+pforensic> filter string
+[+] String to search on packets (case sensitive): hakin9
+
+------------------------[Packet n:629]------------------------
+
+###[ Ethernet ]###
+  dst       = 00:00:00:00:00:00
+  src       = 00:00:00:00:00:00
+  type      = IPv4
+###[ IP ]###
+     version   = 4L
+     ihl       = 5L
+     tos       = 0x0
+     len       = 42
+     id        = 21649
+     flags     = DF
+     frag      = 0L
+     ttl       = 64
+     proto     = udp
+     chksum    = 0xe82f
+     src       = 127.0.0.1
+     dst       = 127.0.0.1
+     \options   \
+###[ UDP ]###
+        sport     = 33098
+        dport     = 3000
+        len       = 22
+        chksum    = 0xfe29
+###[ Raw ]###
+           load      = 'hello hakin9!\n'
+
+```
