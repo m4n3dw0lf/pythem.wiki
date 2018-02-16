@@ -304,7 +304,7 @@ Encode string as address / shellcode / little endian
 
  examples:
 ```
-  xploit> shellcoder abcde
+  xploit> shellcoder
   [+] String to encode: abcd
   [?] Output, [A]Address/[S]Shellcode/[L]LittleEndian (A/S/L): s
   \x64\x63\x62\x61
