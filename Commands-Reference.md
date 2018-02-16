@@ -299,6 +299,17 @@ Decode or encode a string with a chosen pattern.
    xploit> encode hex
 ```
 
+### shellcoder:
+Encode string as address / shellcode / little endian
+
+ examples:
+```
+  xploit> shellcoder abcde
+  [+] String to encode: abcd
+  [?] Output, [A]Address/[S]Shellcode/[L]LittleEndian (A/S/L): s
+  \x64\x63\x62\x61
+```
+
 ### shellcode:
 Get the shellcode of executable file
 
