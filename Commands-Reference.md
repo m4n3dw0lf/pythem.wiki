@@ -67,7 +67,9 @@ Make a tcp(significant-ports)/manual(port)/arp(layer-2) scan.
    [+] Enter the port, ports (separated by commas): 21,22,25,80
 ```
 
-### webcrawl                       Start to crawl an URL target finding links.
+### webcrawl                       
+
+Start to crawl an URL target finding links.
 
  > arguments:
 
