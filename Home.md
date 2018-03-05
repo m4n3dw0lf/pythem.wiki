@@ -36,6 +36,8 @@
   - [print](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#print)
 
 #### SECTION - NETWORK, MAN-IN-THE-MIDDLE AND DENIAL OF SERVICE (DOS)<br>
+  - [scan](https://github.com/m4n3dw0lf/pythem/wiki/Commands-Reference#scan)
+  - [webcrawl](https://github.com/m4n3dw0lf/pythem/wiki/Commands-Reference#webcrawl)
   - [arpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#arpspoof)
   - [dhcpspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dhcpspoof)
   - [dnsspoof](https://github.com/m4n3dw0lf/PytheM/wiki/Commands-Reference#dnsspoof)
